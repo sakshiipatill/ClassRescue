@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/auditpanel.tsx","./src/components/constraintbanner.tsx","./src/components/disruptionbar.tsx","./src/components/resourcematrix.tsx","./src/components/timetablegrid.tsx","./src/data/sampletimetable.ts","./src/engine/parser.ts","./src/engine/solver.ts","./src/types/timetable.ts"],"version":"5.9.3"}
